@@ -296,7 +296,7 @@ if (typingRole) {
       }
     }
 
-    setTimeout(typeRole, deleting ? 45 : 90);
+    setTimeout(typeRole, deleting ? 65 : 110);
   }
 
   typeRole();
