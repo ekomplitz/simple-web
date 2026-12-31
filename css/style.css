@@ -2297,3 +2297,40 @@ body::-webkit-scrollbar {
     animation: none;
   }
 }
+
+/* =========================================
+   MOBILE HERO SMOOTHNESS
+========================================= */
+
+@media (max-width: 650px) {
+
+  .hero {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .hero-aurora,
+  .hero-aurora::before {
+    display: none;
+  }
+
+  .avatar-wrap,
+  .avatar,
+  .avatar-ring {
+    transform: none;
+  }
+
+  .avatar-wrap::before {
+    filter: none;
+  }
+
+  .hero-content h1 {
+    background: none;
+    color: #f4f3ff;
+    -webkit-text-fill-color: #f4f3ff;
+  }
+
+  .typing-cursor {
+    animation-duration: 1s;
+  }
+}
