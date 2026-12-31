@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="Personal space of ekomplitz — Eko Prasetyo Adi.">
+  <title>ekomplitz — Personal Space</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <!-- COSMIC BACKGROUND -->
+  <div class="starfield"></div>
+  <div class="cosmic-beam"></div>
+  <div class="floating-particles" id="floatingParticles"></div>
+  <div class="cursor-glow"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <main class="page-shell">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="ekomplitz home">
+        ekomplitz<span>.</span>
+      </a>
+      <span class="topbar-note">
+        <span class="status-dot"></span>
+        PERSONAL SPACE
+      </span>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero glass-panel" aria-labelledby="profile-name">
+      <div class="hero-content">
+
+        <div class="avatar-wrap">
+          <img
+            class="avatar"
+            src="assets/profile.webp"
+            alt="Foto profil Eko"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+          >
+
+          <div class="avatar-fallback" aria-hidden="true">E</div>
+
+          <span class="avatar-ring"></span>
+
+          <!-- ORBITING PARTICLES -->
+          <div class="orbit-particles">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <p class="eyebrow">HELLO, WORLD!</p>
+
+        <h1 id="profile-name">ekomplitz</h1>
+
+        <p class="role-line">
+          <span id="typingRole"></span>
+          <span class="typing-cursor">|</span>
+        </p>
+
+        <p class="intro">
+          Just a guy who enjoys technology, gaming, and exploring new things.
+          Currently working in IT Support and figuring things out along the way.
+        </p>
+
+        <a class="primary-link" href="#about">
+          Get to know me <span aria-hidden="true">↓</span>
+        </a>
+
+      </div>
+
+      <div class="hero-orbit orbit-a"></div>
+      <div class="hero-orbit orbit-b"></div>
+      <!-- <span class="hero-index">01 / INTRODUCTION</span> -->
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section glass-panel" id="about">
+
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div>
+          <p class="eyebrow">A LITTLE INTRODUCTION</p>
+          <h2>About me<span>.</span></h2>
+        </div>
+      </div>
+
+      <p class="about-copy">
+        Halo! Gw Eko, biasa dikenal di internet sebagai ekomplitz.
+        Gw lulusan D3 Manajemen Informatika yang sekarang bekerja sebagai
+        IT Support dengan status Daily Worker (DW).
+        Di luar pekerjaan, gw suka ngulik teknologi, komputer, desain UI/UX,
+        dan tentunya gaming. Masih banyak hal yang pengen gw pelajari dan
+        eksplor ke depannya.
+      </p>
+
+      <div class="interest-list">
+        <span>Technology</span>
+        <span>IT Support</span>
+        <span>UI / UX Design</span>
+        <span>Gaming</span>
+      </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section glass-panel" id="experience">
+
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <div>
+          <p class="eyebrow">MY JOURNEY</p>
+          <h2>Experience<span>.</span></h2>
+        </div>
+      </div>
+
+      <div class="experience-list">
+
+        <!-- BLUZEA -->
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <span class="experience-status">
+                <span class="status-dot"></span>
+                CURRENT
+              </span>
+              <h3>IT Support</h3>
+              <p class="company">BluZea Resort by Double-Six</p>
+            </div>
+            <span class="experience-date">2026 — Present</span>
+          </div>
+
+          <p class="experience-type">Daily Worker (DW)</p>
+
+          <p class="experience-description">
+            Supporting hotel IT operations, assisting with computer,
+            network, printer, and guest-room entertainment systems,
+            as well as handling daily technical issues.
+          </p>
+
+          <div class="experience-tags">
+            <span>IT Support</span>
+            <span>Networking</span>
+            <span>Hardware</span>
+          </div>
+        </article>
+
+        <!-- MERCURE -->
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <h3>IT Support</h3>
+              <p class="company">Mercure Bali Legian</p>
+            </div>
+            <span class="experience-date">Aug 2025 — Feb 2026</span>
+          </div>
+
+          <p class="experience-type">Internship → Daily Worker</p>
+
+          <p class="experience-description">
+            Assisted with hotel IT operations, troubleshooting computers,
+            printers and network connections, supporting hotel systems,
+            and helping with system installations and migrations.
+          </p>
+
+          <div class="experience-tags">
+            <span>Technical Support</span>
+            <span>Hotel Systems</span>
+            <span>Networking</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- INTERESTS SECTION -->
+    <section class="interests-section" id="interests">
+      <div class="section-heading">
+        <span class="section-label">BEYOND THE SCREEN</span>
+        <h2>A Little About My Interests</h2>
+        <p>Some things I enjoy in my everyday life.</p>
+      </div>
+
+      <div class="interests-grid">
+
+        <div class="interest-card">
+        <div class="interest-icon">
+          <i data-lucide="gamepad-2"></i>
+        </div>
+          <div class="interest-content">
+            <h3>Gaming</h3>
+            <p>Story-driven games, exploration, and a little competitive gaming.</p>
+          </div>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">
+            <i data-lucide="monitor"></i>
+          </div>
+          <div class="interest-content">
+            <h3>Technology</h3>
+            <p>Exploring tech, computers, and figuring out how things work.</p>
+          </div>
+        </div>
+
+        <div class="interest-card">   
+          <div class="interest-icon">
+            <i data-lucide="palette"></i>
+          </div>
+          <div class="interest-content">
+            <h3>Creative</h3>
+            <p>UI/UX design, visual ideas, and experimenting with digital creativity.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOCIAL LINKS -->
+    <section class="section links-section" id="links">
+
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Find me here<span>.</span></h2>
+        </div>
+      </div>
+
+      <div class="social-grid">
+
+        <!-- INSTAGRAM -->
+        <a class="social-card instagram-card"
+           href="https://www.instagram.com/ekomplitz/"
+           target="_blank" rel="noopener noreferrer">
+
+          <span class="social-info">
+            <strong>Instagram</strong>
+            <small>@ekomplitz</small>
+          </span>
+
+          <span class="social-logo">
+            <img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="Instagram">
+          </span>
+        </a>
+
+        <!-- X -->
+        <a class="social-card x-card"
+           href="https://x.com/FXELVNZY"
+           target="_blank" rel="noopener noreferrer">
+
+          <span class="social-info">
+            <strong>X / Twitter</strong>
+            <small>@FXELVNZY</small>
+          </span>
+
+          <span class="social-logo">
+            <img src="https://cdn.simpleicons.org/x/FFFFFF" alt="X">
+          </span>
+        </a>
+
+        <!-- YOUTUBE -->
+        <a class="social-card youtube-card"
+           href="https://www.youtube.com/@ZenithRayChannel"
+           target="_blank" rel="noopener noreferrer">
+
+          <span class="social-info">
+            <strong>YouTube</strong>
+            <small>ZenithRayChannel</small>
+          </span>
+
+          <span class="social-logo">
+            <img src="https://cdn.simpleicons.org/youtube/FFFFFF" alt="YouTube">
+          </span>
+        </a>
+
+        <!-- TIKTOK -->
+        <a class="social-card tiktok-card"
+           href="https://www.tiktok.com/@ekomplitz"
+           target="_blank" rel="noopener noreferrer">
+
+          <span class="social-info">
+            <strong>TikTok</strong>
+            <small>@ekomplitz</small>
+          </span>
+
+          <span class="social-logo">
+            <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok">
+          </span>
+        </a>
+
+        <!-- STEAM -->
+        <a class="social-card steam-card"
+           href="https://steamcommunity.com/id/ekomplitz/"
+           target="_blank" rel="noopener noreferrer">
+
+          <span class="social-info">
+            <strong>Steam</strong>
+            <small>ETERNYX · Gaming Profile</small>
+          </span>
+
+          <span class="social-logo">
+            <img src="https://cdn.simpleicons.org/steam/FFFFFF" alt="Steam">
+          </span>
+        </a>
+
+        <!-- LINKEDIN -->
+      <a class="social-card linkedin-card"
+        href="https://www.linkedin.com/in/eko-prasetyo-adi-860452190/"
+        target="_blank" rel="noopener noreferrer">
+
+        <span class="social-info">
+          <strong>LinkedIn</strong>
+          <small>Professional Profile</small>
+        </span>
+
+        <span class="social-logo">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            width="27"
+            height="27"
+            fill="currentColor"
+            role="img"
+            aria-label="LinkedIn">
+            <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.46H4.97V9h2.96v9.46ZM6.45 7.71a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.01 10.75H15.5v-4.6c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.68H9.22V9h2.84v1.29h.04c.4-.74 1.36-1.52 2.8-1.52 2.99 0 3.56 1.97 3.56 4.53v5.16Z"/>
+          </svg>
+        </span>
+
+      </a>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a class="wordmark footer-mark" href="#">
+        ekomplitz<span>.</span>
+      </a>
+
+      <p>Made with curiosity, a little caffeine, and lots of tabs.</p>
+
+      <small>
+        © <span id="year"></span> ekomplitz. All rights reserved.
+      </small>
+    </footer>
+    
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i data-lucide="arrow-up"></i>
+    </button>
+
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
