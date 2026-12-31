@@ -2208,3 +2208,51 @@ body::-webkit-scrollbar {
     animation: none;
   }
 }
+
+/* =========================================
+   MOBILE PERFORMANCE MODE
+========================================= */
+
+@media (max-width: 650px) {
+
+  /* Kurangi beban glassmorphism */
+  .glass-panel {
+    backdrop-filter: blur(10px) saturate(110%);
+    -webkit-backdrop-filter: blur(10px) saturate(110%);
+  }
+
+  /* Ambient glow lebih ringan */
+  .ambient {
+    filter: blur(45px);
+    opacity: .22;
+  }
+
+  /* Cosmic beam lebih ringan */
+  .cosmic-beam {
+    width: 120vw;
+    height: 220px;
+    filter: blur(22px);
+    opacity: .25;
+  }
+
+  /* Hilangkan partikel mengambang */
+  .floating-particles {
+    display: none;
+  }
+
+  /* Cursor glow tidak diperlukan di layar sentuh */
+  .cursor-glow {
+    display: none;
+  }
+
+  /* Kurangi animasi orbit */
+  .orbit-particles {
+    animation-duration: 24s;
+  }
+
+  /* Kurangi beban animasi card */
+  .experience-card,
+  .interest-card {
+    will-change: auto;
+  }
+}
