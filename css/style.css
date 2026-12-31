@@ -2256,3 +2256,44 @@ body::-webkit-scrollbar {
     will-change: auto;
   }
 }
+
+/* =========================================
+   MOBILE HERO OPTIMIZATION
+========================================= */
+
+@media (max-width: 650px) {
+
+  /* Avatar glow lebih ringan */
+  .avatar-wrap::before {
+    filter: none;
+    opacity: .35;
+    animation: none;
+  }
+
+  /* Border avatar tetap ada, tanpa animasi */
+  .avatar-ring {
+    animation: none;
+    box-shadow: none;
+  }
+
+  /* Orbit particles dimatikan */
+  .orbit-particles {
+    display: none;
+  }
+
+  /* Kurangi efek cahaya avatar */
+  .avatar {
+    box-shadow: 0 0 8px rgba(167,139,250,.2);
+  }
+
+  /* Nama tanpa shimmer bergerak */
+  .hero-content h1 {
+    animation: none;
+    opacity: 1;
+  }
+
+  /* Beam menjadi statis di HP */
+  .cosmic-beam {
+    animation: none;
+  }
+}
